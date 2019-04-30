@@ -1,6 +1,6 @@
 Welcome to the af-ZA_joomla_lang wiki!
 
-- [Woordeboek Dictionary](#Woordeboek Dictionary)
+- [Woordeboek Dictionary](#woordeboek_dictionary)
 
 Some thoughts on all this:
 
