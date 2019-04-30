@@ -1,5 +1,5 @@
-<p>[0123456789] [AAA] [BBB] [CCC] [DDD] [EEE] [FFF] [GGG] [HHH] [III] [JJJ] [KKK] [LLL] [MMM] [NNN] [OOO] [PPP] [QQQ] [RRR] [SSS] [TTT] [UUU] [VVV] [WWW] [XXX] [YYY] [ZZZ]</p>
-<hr width="100%" size="2" />
+[0123456789](0123456789) [A](a) [B](b) [C](c) [D](d) [E](e) [F](f) [G](g) [H](h) [I](i) [J](j) [K](k) [L](l) [M](m) [N](n) [O](o) [P](p) [Q](q) [R](r) [S](s) [T](t) [U](u) [V](v) [W](w) [X](x) [Y](y) [Z](z)
+***
 <p><strong>cache</strong><br />
 (n) kasgeheue, kas (alt. voorlopige geheue, berggeheue.   cache, cachegeheue, hulpgeheue, tussengeheue. EN   cache memory) <br />
 (v) kas, voorlopig bergcache <br />
