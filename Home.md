@@ -1,5 +1,7 @@
 Welcome to the af-ZA_joomla_lang wiki!
 
+- [Woordeboek/Dictionary](#Woordeboek/Dictionary)
+
 Some thoughts on all this:
 
 Today I learned, or "TIL", as they say on Reddit, that the Afrikaans word for podcast is "potgooi".
