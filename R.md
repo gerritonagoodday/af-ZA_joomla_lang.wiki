@@ -1,5 +1,6 @@
-<p>[0123456789] [AAA] [BBB] [CCC] [DDD] [EEE] [FFF] [GGG] [HHH] [III] [JJJ] [KKK] [LLL] [MMM] [NNN] [OOO] [PPP] [QQQ] [RRR] [SSS] [TTT] [UUU] [VVV] [WWW] [XXX] [YYY] [ZZZ]</p>
-<hr width="100%" size="2" />
+[0123456789](0123456789) [A](a) [B](b) [C](c) [D](d) [E](e) [F](f) [G](g) [H](h) [I](i) [J](j) [K](k) [L](l) [M](m) [N](n) [O](o) [P](p) [Q](q) [R](r) [S](s) [T](t) [U](u) [V](v) [W](w) [X](x) [Y](y) [Z](z)
+***
+
 <p><strong>RAM (random-access memory)</strong><br />
 (n) RAM (ewetoeganklike geheue) (LSG   (lees/skryfgeheue), geheue met willekeurige toegang.   EN arbitrary access memory, AF ETG) <br />
 <br />
