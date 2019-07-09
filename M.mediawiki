@@ -1,6 +1,14 @@
 [0123456789](0123456789) [A](a) [B](b) [C](c) [D](d) [E](e) [F](f) [G](g) [H](h) [I](i) [J](j) [K](k) [L](l) [M](m) [N](n) [O](o) [P](p) [Q](q) [R](r) [S](s) [T](t) [U](u) [V](v) [W](w) [X](x) [Y](y) [Z](z)
-***
-<strong>macro</strong><br /> makro <br /> <br /><strong>mailbase</strong><br /> 1. e-poslys, poslys <br />Sien <em>mailing list</em> 2. <br />2. poslysbasis, poslysdatabasis <br />Sien <em>mailing list</em> 1. <br /> <br /><strong>mailing list</strong><br /> 1. <em>n.</em> poslys ('n lys posadresse) <br />Sien <em>distribution list</em> <br />2. e-poslys, poslys ('n gespreksforum waar die medium van kommunikasie per sentraal gekoördineerde e-posbriewe is) <br /> <br /><strong>mail list</strong><br /> Sien <em>mailing list</em> <br /> <br /><strong>mail server</strong><br /> posbediener, e-posbediener <br /> <br /><strong>mainframe</strong><br /> hoofraam (EN main frame, AF hoofrak (verouderd). ) <br /> <br /><strong>manual</strong><br /> hand= <br /> <br /><strong>mapping</strong><br /> <em>n.</em> binding, toewysing <br />Sien <em>map</em> <br /> <br /><strong>map</strong><br /> <em>v.</em> bind aan, toewys, las, roeteer, bind <br />Sien <em>mapping</em> <br /> <br /><strong>markup language</strong><br /> markeertaal (alt. opmerktaal) <br /> <br /><strong>mass mailing virus</strong><br /> massaposvirus <br /> <br /><strong>master file</strong><br /> meesterlêer (hooflêer) <br /> <br /><strong>master text</strong><br /> meesterteks <br /> <br /><strong>master</strong><br /> meester <br /> <br /><strong>master boot record (MBR)</strong><br /> meesterselflaairekord <br /> <br />
+
+<strong>macro</strong><br /> makro <br /> <br /><strong>mailbase</strong><br /> 1. e-poslys, poslys <br />Sien <em>mailing list</em> 2. <br />2. poslysbasis, poslysdatabasis <br />Sien <em>mailing list</em> 1. <br /> <br /><strong>mailing list</strong><br /> 1. <em>n.</em> poslys ('n lys posadresse) <br />Sien <em>distribution list</em> <br />2. e-poslys, poslys ('n gespreksforum waar die medium van kommunikasie per sentraal gekoördineerde e-posbriewe is) <br /> <br />
+<strong>mail list</strong><br /> Sien <em>mailing list</em> <br /> <br /><strong>mail server</strong><br /> posbediener, e-posbediener <br /> <br />
+<strong>mainframe</strong><br/>hoofraam (EN main frame, AF hoofrak (verouderd). )<br/><br/>
+<strong>manual</strong><br/>Per hand<br/><br/>
+<strong>malware</strong><br/>wanware, skadelike programmatuur<br/><br/>
+<strong>mapping</strong><br /> <em>n.</em> binding, toewysing <br />Sien <em>map</em> <br /> <br /><strong>map</strong><br /> <em>v.</em> bind aan, toewys, las, roeteer, bind <br />Sien <em>mapping</em> <br /> <br /><strong>markup language</strong><br /> markeertaal (alt. opmerktaal) <br /> <br />
+
+<strong>mass mailing virus</strong><br /> massaposvirus <br /> <br /><strong>master file</strong><br /> meesterlêer (hooflêer) <br /> <br />
+<strong>master text</strong><br /> meesterteks <br /> <br /><strong>master</strong><br /> meester <br /> <br /><strong>master boot record (MBR)</strong><br /> meesterselflaairekord <br /> <br />
 
 
 
