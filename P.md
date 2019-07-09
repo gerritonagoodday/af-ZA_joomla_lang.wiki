@@ -158,12 +158,19 @@ stipper (alt. plotter) <br />
 <strong>plug into</strong><br />
 koppel, aanlê <br />
 <br />
+
+<strong>podcast</strong><br />
+potgooi<br />
+<br />
+
 <strong>point of presence (PoP)</strong><br />
 toegangspunt (TGP), inbelpunt (IBP) <br />
 <br />
+
 <strong>pointer</strong><br />
 wyser (Die muispyltjie) <br />
 <br />
+
 <strong>polite</strong><br />
 <em><indeksering></em> (adj) manierlik, goed gemanierd   (Beskrywend van 'n soekgogga wat tot 'n gegewe groot mate   probeer om die geïndekseerde bediener nie onnodig te pla   met soorte versoeke wat op daardie bediener onwelkom sou   wees nie. Onmanierlike versoeksoorte kan o.a. insluit om   instruksies van robot.txt- en robot-metamerkers te   ignoreer, om te veel versoeke in 'n kort tydperk te stel,   of om ongewenste versoeke te stuur vir bepaalde lêertipes,   gidsdieptes of sirkelhiperskakelings) <br />
 <br />
